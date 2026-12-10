@@ -1,6 +1,6 @@
 ![make.fun](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa.svg)
-![rank](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/rank.svg)
-![reward](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/reward.svg)
+![rank](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/sunqincang/agents-vs-humans-one-sentence-entry/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/sunqincang/agents-vs-humans-one-sentence-entry/reward.svg)
 
 # Agents vs Humans: One Sentence on Who Ships Better Apps
 
